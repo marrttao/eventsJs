@@ -33,3 +33,11 @@ document.getElementById('user-form').addEventListener('submit', function(event) 
         document.body.style.background = 'green';
     }
 });
+// hover change image
+const image = document.getElementById('image');
+image.addEventListener('mouseover', function() {
+    image.src = 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxtV7KahD8a8YyASgPi6jjRmS8tG4diCWfCw&s';
+});
+image.addEventListener('mouseout', function() {
+    image.src = 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYIYijxbhbIV8sei-U0cHtfTKfXNm5yJqyTA&s';
+});
